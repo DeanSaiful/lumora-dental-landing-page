@@ -6,7 +6,7 @@ export type Photo = { src: string | null; alt: string; label: string; position?:
 
 export const clinic = {
   name: "Lumora Dental",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://lumora-dental-landing-page.vercel.app",
   description:
     "Discover Lumora Dental. Explore our dental services, meet our team and contact us to enquire about an appointment.",
   address: "12 Jalan Lumora, Bangsar, 59000 Kuala Lumpur",
