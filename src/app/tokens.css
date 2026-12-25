@@ -1,0 +1,56 @@
+/* Design tokens: values from DESIGN_SYSTEM.md. Every colour and font in the site goes through these. */
+:root {
+  /* Brand palette */
+  --color-ivory: #F8F6F1;
+  --color-sand: #E7DDD0;
+  --color-sage: #A8B8A2;
+  --color-olive: #35483B;
+  --color-gold: #C5A46D;
+  --color-charcoal: #30352F;
+  --color-white: #FFFFFF;
+  --color-light-sage: #E8EEE5;
+  --color-dark-olive: #27372D;
+  --color-border: #E5DED3;
+  --color-warm-grey: #6B675F; /* #8C877E darkened: the original fails AA for small text on ivory */
+  --color-success: #477A59;
+  --color-error: #B64B45;
+
+  /* Roles (names the Hallmark base reads) */
+  --color-paper: var(--color-ivory);
+  --color-paper-2: var(--color-sand);
+  --color-paper-3: var(--color-light-sage);
+  --color-ink: var(--color-olive);
+  --color-ink-2: var(--color-dark-olive);
+  --color-text: var(--color-charcoal);
+  --color-muted: var(--color-warm-grey);
+  --color-rule: var(--color-border);
+  --color-accent: var(--color-gold);
+  --color-accent-ink: var(--color-dark-olive);
+  --color-focus: var(--color-olive);
+  --color-backdrop: rgb(39 55 45 / 0.88);
+  --color-on-dark-hover: rgb(255 255 255 / 0.12);
+  --color-rule-dark: rgb(248 246 241 / 0.15);
+
+  --font-display: var(--font-dm-serif), ui-serif, Georgia, serif;
+  --font-body: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+
+  /* Type scale: mobile to desktop sizes from the design system */
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.125rem;
+  --text-h3: clamp(1.25rem, 0.5vw + 1.125rem, 1.375rem);
+  --text-section: clamp(2rem, 1.6vw + 1.5rem, 2.625rem);
+  --text-display: clamp(2.5rem, 3vw + 1.5rem, 4rem);
+
+  /* Space (4px steps) */
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --section-gap: 112px; --section-gap-s: 80px;
+
+  /* Layout */
+  --container: 1280px; --gutter: 24px; --gap-columns: 32px; --nav-h: 72px;
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 24px; --radius-2xl: 32px; --radius-pill: 999px; --radius-card: var(--radius-lg);
+  --shadow-md: 0 8px 24px rgb(48 53 47 / 0.07);
+
+  /* Motion */
+  --dur-micro: 150ms; --dur-short: 250ms; --dur-long: 450ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --z-sticky-nav: 300; --z-toast: 500;
+}
